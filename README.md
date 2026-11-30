@@ -4,6 +4,7 @@
 [![Code license: MIT](https://img.shields.io/badge/code-MIT-blue.svg)](LICENSE)
 [![Data license: CC BY 4.0](https://img.shields.io/badge/data-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![Dataset DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24382480.svg)](https://doi.org/10.5281/zenodo.24382480)
+[![Code DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24676503.svg)](https://doi.org/10.5281/zenodo.24676503)
 
 Code for the paper
 
@@ -163,7 +164,7 @@ Identifiers and comments are in Vietnamese. The most frequent words: *mau* sampl
 
 ## Citation
 
-If you use the code or the benchmark, please cite the paper and the dataset. GitHub shows the citation from [`CITATION.cff`](CITATION.cff) under "Cite this repository".
+If you use the code or the benchmark, please cite the paper and the dataset; the code itself (release v1.0.0) is archived at [doi.org/10.5281/zenodo.24676503](https://doi.org/10.5281/zenodo.24676503). GitHub shows the citation from [`CITATION.cff`](CITATION.cff) under "Cite this repository".
 
 ```bibtex
 @misc{ho2026vnflood_data,
@@ -173,6 +174,15 @@ If you use the code or the benchmark, please cite the paper and the dataset. Git
   publisher = {Zenodo},
   version   = {1.0.0},
   doi       = {10.5281/zenodo.24382480}
+}
+
+@software{ho2026vnflood_code,
+  author    = {Ho, Minh-Hieu and Le, Trong-Nghia and Nguyen, Viet-Nam and Nguyen, Thien-Bao},
+  title     = {Vietnam Flood Forecasting: code for an event-split benchmark of short-range flood inundation forecasting},
+  year      = {2026},
+  publisher = {Zenodo},
+  version   = {1.0.0},
+  doi       = {10.5281/zenodo.24676503}
 }
 ```
 

@@ -5,6 +5,15 @@ type: software
 license: MIT
 repository-code: "https://github.com/mhieuz-dev/vietnam-flood-forecasting"
 version: 1.0.0
+doi: 10.5281/zenodo.24676503
+date-released: 2026-11-30
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.24676503
+    description: Code archived on Zenodo (release v1.0.0)
+  - type: doi
+    value: 10.5281/zenodo.24382480
+    description: Benchmark dataset on Zenodo
 authors:
   - family-names: Ho
     given-names: Minh-Hieu
